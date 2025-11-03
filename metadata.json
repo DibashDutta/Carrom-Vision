@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Carrom Vision",
+  "description": "A web-based simulation of a predictive overlay assistant for the game of Carrom. This application helps users by displaying real-time predictive guiding lines for shots, including rebounds and pocketing predictions. It features a mock 'learning' mode and a 'playing' mode with an AI shot suggestion feature powered by the Gemini API.",
+  "requestFramePermissions": []
+}
